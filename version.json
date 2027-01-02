@@ -1,6 +1,9 @@
 {
-  "version": "1.0.0",
-  "downloadUrl": "https://github.com/jayaramkumaresh991-cloud/meatdesk/releases/latest/download/MeatDesk-Setup-v1.0.0.exe",
-  "releaseDate": "2027-01-01",
-  "notes": "Initial release of MeatDesk v1.0.0"
+  "version": "1.0.1",
+  "releaseDate": "2027-01-02",
+  "downloadUrl": "https://github.com/jayaramkumaresh991-cloud/meatdesk/releases/latest/download/MeatDesk-Setup-v1.0.1.exe",
+  "notes": "MeatDesk v1.0.1 release for live GitHub auto-update verification",
+  "sha256": "3A79692B3BACDA97BD1C3292A5F6A477A7458263B33A872767222E2149A7CB47",
+  "mandatory": false,
+  "minSupportedVersion": "1.0.0"
 }
